@@ -306,10 +306,15 @@ behavior:"smooth"
 
 // ================================
 // CONTACT FORM
+// Die Anfrage wird als fertige Nachricht in WhatsApp oder
+// im E-Mail-Programm geöffnet. Es werden keine Daten über
+// einen Drittanbieter oder Server dieser Website übertragen.
 // ================================
 
 const contactForm=document.getElementById("contactForm");
 const formStatus=document.getElementById("formStatus");
+const WA_NUMBER="4915908445660";
+const MAIL_TO="autoreinigung.yilmaz@gmx.de";
 
 function showFormStatus(type, text){
     if(!formStatus) return;
@@ -319,64 +324,58 @@ function showFormStatus(type, text){
 
 if(contactForm){
 
-contactForm.addEventListener("submit", async (e) => {
+let sendVia="whatsapp";
+
+contactForm.querySelectorAll("[data-send]").forEach(btn=>{
+    btn.addEventListener("click",()=>{ sendVia=btn.dataset.send; });
+});
+
+contactForm.addEventListener("submit",(e)=>{
 
 e.preventDefault();
 
+const name = contactForm.name.value.trim();
 const phone = contactForm.telefon.value.trim();
 const email = contactForm.email.value.trim();
+const car = contactForm.fahrzeug.value.trim();
+const msg = contactForm.nachricht.value.trim();
+
+if(!name){
+    showFormStatus("error","Bitte gib deinen Namen an.");
+    contactForm.name.focus();
+    return;
+}
 
 if(!phone && !email){
-    showFormStatus("error", "Bitte gib eine Telefonnummer oder E-Mail-Adresse an, damit wir dich erreichen können.");
+    showFormStatus("error","Bitte gib eine Telefonnummer oder E-Mail-Adresse an, damit wir dich erreichen können.");
     contactForm.telefon.focus();
     return;
 }
 
-const submitBtn = contactForm.querySelector('button[type="submit"]');
-const originalLabel = submitBtn.textContent;
-
-submitBtn.disabled = true;
-submitBtn.textContent = "Wird gesendet …";
-showFormStatus("", "");
-
-try {
-
-const formData = new FormData(contactForm);
-
-// Konfigurator-Auswahl mitsenden, damit die Anfrage vollständig ist
-const cfg = [
+const lines = [
+    "Hallo, ich möchte eine Fahrzeugaufbereitung anfragen.",
+    "",
+    "Name: " + name,
+    phone ? "Telefon: " + phone : null,
+    email ? "E-Mail: " + email : null,
+    car ? "Fahrzeug: " + car : null,
+    "",
+    "Konfigurator:",
     "Fahrzeugklasse: " + (vehicleOutput ? vehicleOutput.textContent.trim() : "-"),
     "Paket: " + (packageOutput ? packageOutput.textContent.trim() : "-"),
     "Extras: " + (extrasOutput ? extrasOutput.textContent.trim() : "-"),
-    "Richtpreis: " + (priceOutput ? priceOutput.textContent.trim() : "-")
-].join(" | ");
-formData.append("konfigurator", cfg);
+    "Richtpreis: ab " + (priceOutput ? priceOutput.textContent.trim() : "-"),
+    msg ? "" : null,
+    msg ? "Nachricht: " + msg : null
+].filter(l => l !== null).join("\n");
 
-formData.append("_subject", "Neue Anfrage über autoyilmaz.de");
-formData.append("_template", "table");
-formData.append("_captcha", "false");
-
-const response = await fetch("https://formsubmit.co/ajax/autoreinigung.yilmaz@gmx.de", {
-    method: "POST",
-    headers: { "Accept": "application/json" },
-    body: formData
-});
-
-if (!response.ok) throw new Error("Senden fehlgeschlagen");
-
-showFormStatus("success", "Vielen Dank! Deine Anfrage ist angekommen. Wir melden uns schnellstmöglich bei dir.");
-
-contactForm.reset();
-
-} catch (err) {
-
-showFormStatus("error", "Das hat leider nicht geklappt. Bitte versuch es erneut oder schreib uns direkt per WhatsApp oder Telefon.");
-
-} finally {
-
-submitBtn.disabled = false;
-submitBtn.textContent = originalLabel;
-
+if(sendVia==="email"){
+    const subject = "Anfrage Fahrzeugaufbereitung – " + name;
+    window.location.href = "mailto:" + MAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines);
+    showFormStatus("success","Dein E-Mail-Programm wurde mit deiner Anfrage geöffnet. Bitte dort noch auf „Senden“ tippen. Falls sich nichts geöffnet hat, schreib uns an " + MAIL_TO + ".");
+}else{
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines), "_blank", "noopener");
+    showFormStatus("success","WhatsApp wurde mit deiner Anfrage geöffnet. Bitte dort noch auf „Senden“ tippen.");
 }
 
 });

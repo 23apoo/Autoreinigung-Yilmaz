@@ -4070,3 +4070,6 @@ h3,h4{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 .about-features div{font-size:13px}
 .about h2{font-size:32px!important;line-height:1.15}
 }
+.form-actions{display:flex;gap:14px;flex-wrap:wrap}
+.form-actions button{flex:1 1 200px}
+.form-actions .button-primary{background:#25D366;border-color:#25D366;color:#fff}

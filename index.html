@@ -75,12 +75,19 @@
 
 <header class="hero">
 
-<img
+<video
   id="heroVideo"
-  src="assets/images/aussen.jpg"
-  alt=""
-  fetchpriority="high"
-  decoding="async">
+  autoplay
+  muted
+  loop
+  playsinline
+  preload="metadata"
+  poster="assets/images/aussen.jpg"
+  aria-hidden="true">
+
+  <source src="assets/images/rs7.mp4" type="video/mp4">
+
+</video>
 
 <div class="hero-dark"></div>
 
@@ -1180,13 +1187,14 @@ Wir melden uns schnellstmöglich bei dir.
 <textarea id="cf-msg" rows="5" name="nachricht" placeholder="Wunschtermin, gewünschtes Paket, Zustand des Fahrzeugs …"></textarea>
 </div>
 
-<input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+<p class="form-hint">* Pflichtfeld. Bitte gib Telefon oder E-Mail an. Deine Auswahl aus dem Konfigurator wird automatisch in die Nachricht übernommen.</p>
 
-<p class="form-hint">* Pflichtfeld. Bitte gib Telefon oder E-Mail an. Deine Auswahl aus dem Konfigurator wird automatisch mitgesendet.</p>
+<div class="form-actions">
+<button type="submit" class="button-primary" data-send="whatsapp">Per WhatsApp senden</button>
+<button type="submit" class="button-secondary" data-send="email">Per E-Mail senden</button>
+</div>
 
-<button type="submit" class="button-primary">Unverbindlich anfragen</button>
-
-<p class="form-privacy">Deine Angaben verwenden wir nur zur Bearbeitung deiner Anfrage. Die Übermittlung erfolgt über den Dienst FormSubmit. Details in der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a>.</p>
+<p class="form-privacy">Beim Absenden öffnet sich WhatsApp bzw. dein E-Mail-Programm mit deiner fertigen Anfrage – du musst sie dort nur noch abschicken. Über diese Website selbst werden keine Formulardaten gespeichert oder übertragen. Details in der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a>.</p>
 
 <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
 
