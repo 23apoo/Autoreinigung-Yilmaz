@@ -244,3 +244,134 @@
   .price-teaser .button-block, .cta-banner .hero-buttons a { width: 100% !important; display: flex !important; }
   .footer-legal { flex-direction: row !important; flex-wrap: wrap; justify-content: center; }
 }
+
+/* =====================================================
+   V2: KOMPAKTE STARTSEITE (weniger scrollen)
+===================================================== */
+
+/* Desktop: 3 Leistungen nebeneinander */
+@media (min-width: 761px) {
+  .experience-grid { grid-template-columns: repeat(3, 1fr) !important; }
+}
+
+@media (max-width: 760px) {
+
+  main > section,
+  section.experience, section.configurator, section.reviews, section.pricing,
+  section.gallery, section.about-section, section.contact {
+    padding: 56px 20px !important;
+  }
+  .section-head, .experience-header { margin-bottom: 24px !important; }
+  .section-head h2, .experience-header h2, .about h2 { font-size: 28px !important; }
+
+  /* --- Hero etwas kürzer --- */
+  .hero { min-height: 88svh !important; }
+  .hero-content { padding: 120px 20px 84px !important; }
+
+  /* --- Leistungen: kompakte Zeilen --- */
+  .experience-grid { gap: 10px !important; }
+  .experience-card { grid-template-columns: 84px 1fr !important; border-radius: 16px !important; position: relative; }
+  .experience-image { min-height: 0 !important; }
+  .experience-content { padding: 14px 16px !important; justify-content: center; }
+  .experience-content h3 { font-size: 16px !important; margin-bottom: 4px !important; }
+  .experience-content p { font-size: 13px !important; margin-bottom: 0 !important; line-height: 1.45 !important; }
+  .experience-content a {
+    position: absolute; inset: 0; opacity: 0; font-size: 0 !important; padding: 0 !important;
+  }
+  .experience-card::after {
+    content: "›"; position: absolute; right: 16px; top: 50%; transform: translateY(-50%);
+    font-size: 26px; color: var(--primary); line-height: 1;
+  }
+  .experience-content { padding-right: 36px !important; }
+
+  /* --- Wischbare Karten (Preise, Bewertungen) --- */
+  .swipe {
+    display: flex !important; gap: 12px !important;
+    overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+    margin: 0 -20px !important; padding: 4px 20px 8px !important;
+    scrollbar-width: none;
+  }
+  .swipe::-webkit-scrollbar { display: none; }
+  .swipe > * { flex: 0 0 84% !important; scroll-snap-align: center; margin: 0 !important; }
+  .swipe-hint { display: block !important; text-align: center; font-size: 13px; color: #888; margin-top: 10px; }
+
+  .price-card { padding: 22px 20px !important; }
+  .price-card h4 { font-size: 30px !important; margin-bottom: 12px !important; }
+  .price-card li { font-size: 14px !important; margin-bottom: 6px !important; }
+  .pricing-note { margin-top: 18px !important; font-size: 13px !important; }
+  .pricing-note p { margin-bottom: 6px !important; }
+  .pricing-note .button-secondary { display: none !important; }
+
+  .review-card { padding: 20px !important; }
+  .review-card blockquote { font-size: 14px !important; margin-bottom: 14px !important; }
+  .reviews-note { margin-top: 14px !important; }
+
+  /* --- Preisrechner kompakt --- */
+  .config-left h3 { font-size: 15px !important; margin: 18px 0 8px !important; color: var(--text2); font-weight: 600; }
+  .vehicle-grid { grid-template-columns: repeat(3, 1fr) !important; gap: 8px !important; }
+  .vehicle { min-height: 48px !important; padding: 10px 6px !important; font-size: 14px !important; align-items: center !important; text-align: center !important; }
+  .vehicle span { display: none !important; }
+  .package-grid { gap: 8px !important; }
+  .package { min-height: 48px !important; padding: 12px 16px !important; font-size: 15px !important; }
+  .extras-grid { gap: 8px !important; }
+  .extras-grid label { min-height: 46px !important; padding: 10px 12px !important; font-size: 14px !important; }
+  .configurator-wrapper { gap: 18px !important; }
+  .summary-card { padding: 20px !important; }
+  .summary-card h3 { display: none; }
+  .summary-row { padding: 8px 0 !important; font-size: 14px !important; }
+  .summary-total { margin-top: 6px !important; padding-top: 10px !important; }
+  .summary-total h2 { font-size: 34px !important; }
+  .price-disclaimer { font-size: 12px !important; margin: 6px 0 14px !important; }
+
+  /* --- Galerie --- */
+  .before-card .image, .after-card .image { aspect-ratio: 1 / 1; }
+  .before-card h3, .after-card h3 { font-size: 14px !important; padding: 10px 12px !important; }
+
+  /* --- Über mich: Bild klein neben dem Titel --- */
+  .about { gap: 18px !important; }
+  .about-right img { aspect-ratio: 16 / 10 !important; max-height: 220px !important; object-position: center 35%; }
+  .about-left p:not(.section-tag) { font-size: 15px !important; margin-bottom: 0 !important; }
+  .about-features { display: none !important; }
+
+  /* --- Kontakt kompakt --- */
+  .contact-benefits { display: none !important; }
+  .contact-info { display: grid !important; grid-template-columns: 1fr 1fr; gap: 14px !important; }
+  .contact-info a, .contact-info div { font-size: 14px !important; }
+  .contact-info a[href^="mailto"] { grid-column: 1 / -1; }
+  .whatsapp-big { margin: 14px 0 18px !important; }
+  #cf-msg { min-height: 96px; }
+  .input-group { margin-bottom: 12px !important; }
+
+  /* --- Footer kompakt --- */
+  footer { padding: 40px 20px 28px !important; }
+  .footer-top { gap: 24px 16px !important; margin-bottom: 24px !important; }
+  .footer-brand img { display: none !important; }
+  .footer-brand p { font-size: 14px !important; color: var(--text2); }
+  .footer-services { display: none !important; }
+  .footer-links { display: grid !important; grid-template-columns: 1fr 1fr; gap: 8px 16px !important; }
+  .footer-links h3 { grid-column: 1 / -1; }
+  .footer-top { grid-template-columns: 1fr !important; }
+}
+
+.swipe-hint { display: none; }
+
+@media (max-width: 760px) {
+  .input-row { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  .input-row .input-group input { padding: 14px 12px !important; }
+  #cf-msg { min-height: 84px !important; }
+  .contact-card .whatsapp-big,
+  .contact-info div { display: none !important; }
+  .contact-info { grid-template-columns: 1fr !important; gap: 10px !important; }
+  .contact-card > p { margin-bottom: 12px !important; }
+  .summary-row { display: none !important; }
+  .summary-total { margin-top: 0 !important; padding-top: 0 !important; border: 0 !important; }
+  section.gallery { padding-bottom: 16px !important; }
+  section.about-section { padding-top: 40px !important; }
+  .about-right { justify-self: stretch !important; }
+  .about-right img { width: 100% !important; }
+  .google-rating { display: inline-flex !important; flex-wrap: nowrap !important; gap: 8px !important; }
+  .google-rating-text { flex-basis: auto !important; font-size: 13px !important; }
+  .reviews-note { font-size: 11px !important; }
+}
+.experience-content h3 { hyphens: manual !important; -webkit-hyphens: manual !important; overflow-wrap: normal; }
+@media (min-width: 761px) { .experience-content h3 { font-size: clamp(18px, 1.6vw, 24px) !important; } }
