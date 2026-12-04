@@ -2,16 +2,6 @@
 <html lang="de">
 
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-KKTXLCEM3Z"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-KKTXLCEM3Z');
-</script>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -22,19 +12,44 @@
 
 <meta property="og:title" content="Autoreinigung Yilmaz | Premium Fahrzeugaufbereitung">
 <meta property="og:description" content="Premium Fahrzeugaufbereitung in Bad Bramstedt: Innen- und Außenaufbereitung, Motorraum, mobiler Service und Abholung.">
-<meta property="og:image" content="assets/images/aussen.jpg">
+<meta property="og:image" content="https://www.autoyilmaz.de/assets/images/aussen.jpg">
+<meta property="og:url" content="https://www.autoyilmaz.de/">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<link rel="canonical" href="https://www.autoyilmaz.de/">
+<link rel="apple-touch-icon" href="assets/images/logo.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoWash",
+  "name": "Autoreinigung Yilmaz",
+  "description": "Premium Fahrzeugaufbereitung in Bad Bramstedt: Innen- und Außenaufbereitung, Motorraumaufbereitung, Ozonbehandlung und Abholservice.",
+  "url": "https://www.autoyilmaz.de/",
+  "image": "https://www.autoyilmaz.de/assets/images/aussen.jpg",
+  "logo": "https://www.autoyilmaz.de/assets/images/logo.png",
+  "telephone": "+4915908445660",
+  "email": "autoreinigung.yilmaz@gmx.de",
+  "priceRange": "ab 69 €",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Liethberg 17",
+    "postalCode": "24576",
+    "addressLocality": "Bad Bramstedt",
+    "addressCountry": "DE"
+  },
+  "areaServed": "Bad Bramstedt und Umgebung",
+  "sameAs": ["https://www.instagram.com/autoreinigung.yilmaz/"]
+}
+</script>
 
 <meta name="theme-color" content="#000000">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/images/aussen.jpg" as="image">
+<link rel="stylesheet" href="assets/fonts/fonts.css">
 
 <link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="assets/js/gsap.min.js" defer></script>
 
 </head>
 
@@ -44,7 +59,7 @@
 
 <div class="loader-logo">
 
-<img src="assets/images/logo.png" alt="Logo">
+<img src="assets/images/logo.png" alt="Autoreinigung Yilmaz Logo" width="160" height="160" loading="lazy">
 
 </div>
 
@@ -60,18 +75,12 @@
 
 <header class="hero">
 
-<video
+<img
   id="heroVideo"
-  autoplay
-  muted
-  loop
-  playsinline
-  preload="auto"
-  poster="assets/images/aussen.jpg">
-
-  <source src="assets/images/rs7.mp4" type="video/mp4">
-
-</video>
+  src="assets/images/aussen.jpg"
+  alt=""
+  fetchpriority="high"
+  decoding="async">
 
 <div class="hero-dark"></div>
 
@@ -160,7 +169,7 @@ Leistungen ansehen
 
 <span class="hero-badge-stars">★★★★★</span>
 
-<span class="hero-badge-text">100+ Fahrzeuge aufbereitet</span>
+<span class="hero-badge-text">5,0 bei Google · 60+ Fahrzeuge aufbereitet</span>
 
 </div>
 
@@ -283,7 +292,7 @@ class="experience">
 
 <p>
 
-EXPERIENCE
+LEISTUNGEN
 
 </p>
 
@@ -492,7 +501,7 @@ Stelle deine Aufbereitung zusammen
 
 <span>
 
-Der Preis wird automatisch berechnet.
+Dein Richtpreis wird automatisch berechnet.
 
 </span>
 
@@ -655,7 +664,7 @@ Paket
 
 <strong id="packageOutput">
 
-Innenreinigung
+Innen- oder Außenaufbereitung
 
 </strong>
 
@@ -681,13 +690,13 @@ Keine
 
 <span>
 
-Gesamtpreis
+Richtpreis ab
 
 </span>
 
 <h2 id="priceOutput">
 
-49 €
+69 €
 
 </h2>
 
@@ -695,7 +704,7 @@ Gesamtpreis
 
 <p class="price-disclaimer">
 
-Ungefährer Richtpreis. Nach deiner Anfrage erhältst du ein individuelles Angebot passend zu deinem Fahrzeug.
+Unverbindlicher Richtpreis (Endpreis, gemäß § 19 UStG ohne Umsatzsteuer). Der verbindliche Preis hängt vom Zustand deines Fahrzeugs ab – du bekommst vor Auftragsbeginn ein festes Angebot.
 
 </p>
 
@@ -721,7 +730,7 @@ class="reviews">
 
 <p>
 
-KUNDEN
+KUNDENSTIMMEN
 
 </p>
 
@@ -731,80 +740,65 @@ Das sagen unsere Kunden
 
 </h2>
 
+<a class="google-rating" href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">
+<span class="google-rating-score">5,0</span>
+<span class="google-rating-stars" aria-hidden="true">★★★★★</span>
+<span class="google-rating-text">Bewertung auf Google ansehen →</span>
+</a>
+
 </div>
 
 <div class="reviews-grid">
 
-<div class="review-card">
+<figure class="review-card">
 
-<div class="stars">
+<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
 
-★★★★★
+<blockquote>
+
+„Ich habe dort sowohl meinen Porsche 911 Turbo S als auch meinen VW Polo reinigen lassen und bin mit dem Ergebnis bei beiden Fahrzeugen mehr als zufrieden. […] Man merkt sofort, dass hier mit viel Liebe zum Detail, Sorgfalt und Leidenschaft gearbeitet wird.“
+
+</blockquote>
+
+<figcaption><strong>Sidar E.</strong><span>Google-Rezension</span></figcaption>
+
+</figure>
+
+<figure class="review-card">
+
+<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+
+<blockquote>
+
+„Mein Golf 7 wurde bei Autoreinigung Yilmaz super aufbereitet und sieht wieder aus wie neu. Die Arbeit wurde sehr gründlich und professionell erledigt. […] Ich komme definitiv wieder.“
+
+</blockquote>
+
+<figcaption><strong>Malek N.</strong><span>Google-Rezension</span></figcaption>
+
+</figure>
+
+<figure class="review-card">
+
+<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+
+<blockquote>
+
+„Ich bin absolut begeistert vom Endergebnis. Mein Auto sieht wieder aus wie neu, selbst die hartnäckigsten Flecken wurden entfernt. […] Eine klare Weiterempfehlung meinerseits.“
+
+</blockquote>
+
+<figcaption><strong>Sara S.</strong><span>Google-Rezension</span></figcaption>
+
+</figure>
 
 </div>
 
-<p>
+<p class="reviews-note">
 
-Mein Auto sah aus wie neu, sogar die Ecken im Kofferraum waren
-blitzsauber. Klare Empfehlung.
+Ausgewählte, gekürzte Auszüge aus unseren öffentlichen Google-Rezensionen. Die Bewertungen werden weder von uns noch von Google daraufhin überprüft, ob die Verfasser unsere Leistung tatsächlich in Anspruch genommen haben. Alle Rezensionen findest du ungekürzt auf <a href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">Google</a>.
 
 </p>
-
-<strong>
-
-Lukas Meyer
-
-</strong>
-
-</div>
-
-<div class="review-card">
-
-<div class="stars">
-
-★★★★★
-
-</div>
-
-<p>
-
-Schnell, freundlich und richtig gründlich. Ich komme auf jeden
-Fall wieder.
-
-</p>
-
-<strong>
-
-Sophie Bauer
-
-</strong>
-
-</div>
-
-<div class="review-card">
-
-<div class="stars">
-
-★★★★★
-
-</div>
-
-<p>
-
-Endlich jemand, der wirklich auf Details achtet. Der Innenraum
-riecht wieder wie neu.
-
-</p>
-
-<strong>
-
-Tim Petersen
-
-</strong>
-
-</div>
-
-</div>
 
 </section>
 
@@ -815,7 +809,7 @@ class="stats">
 
 <h2>
 
-100+
+60+
 
 </h2>
 
@@ -847,13 +841,13 @@ Handarbeit
 
 <h2>
 
-★★★★★
+5,0 ★
 
 </h2>
 
 <p>
 
-Detailtreue
+auf Google
 
 </p>
 
@@ -985,6 +979,16 @@ ab 299€
 
 </div>
 
+<div class="pricing-note">
+
+<p>Alle Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
+
+<p>Aufpreis nach Fahrzeuggröße: Mittelklasse (z. B. SUV, Kombi) +20 €, Groß (z. B. Van, Transporter) +40 €. Extras: Sitzreinigung +20 €, Tierhaarentfernung +30 €, Ozonbehandlung +40 €, Abholservice +20 €. Bei starker Verschmutzung sprechen wir den Preis vorher mit dir ab.</p>
+
+<a href="#konfigurator" class="button-secondary">Preis im Konfigurator berechnen</a>
+
+</div>
+
 </section>
 <section
 id="galerie"
@@ -1093,7 +1097,7 @@ voller Hingabe.
 
 <div>✓ Ehrlichkeit & Qualität</div>
 
-<div>✓ Familientradition seit Jahren</div>
+<div>✓ Werte aus der Familie</div>
 
 <div>✓ Kein Auto wie das andere</div>
 
@@ -1105,7 +1109,7 @@ voller Hingabe.
 
 <img
 src="assets/images/apo.jpg"
-alt="Apo Yılmaz"
+alt="Apo Yilmaz"
 loading="lazy"
 decoding="async">
 
@@ -1145,91 +1149,46 @@ Wir melden uns schnellstmöglich bei dir.
 
 <div class="contact-left">
 
-<form id="contactForm">
+<form id="contactForm" novalidate>
 
 <div class="input-group">
+<label for="cf-name">Name *</label>
+<input id="cf-name" type="text" name="name" placeholder="Dein Name" autocomplete="name" required>
+</div>
 
-<label>
+<div class="input-row">
 
-Name
+<div class="input-group">
+<label for="cf-tel">Telefon</label>
+<input id="cf-tel" type="tel" name="telefon" placeholder="Deine Telefonnummer" autocomplete="tel">
+</div>
 
-</label>
-
-<input
-type="text"
-name="name"
-placeholder="Dein Name"
-required>
+<div class="input-group">
+<label for="cf-mail">E-Mail</label>
+<input id="cf-mail" type="email" name="email" placeholder="name@email.de" autocomplete="email">
+</div>
 
 </div>
 
 <div class="input-group">
-
-<label>
-
-Telefon
-
-</label>
-
-<input
-type="tel"
-name="telefon"
-placeholder="01590 8445660">
-
+<label for="cf-car">Fahrzeug</label>
+<input id="cf-car" type="text" name="fahrzeug" placeholder="z. B. Audi A4 Avant">
 </div>
 
 <div class="input-group">
-
-<label>
-
-E-Mail
-
-</label>
-
-<input
-type="email"
-name="email"
-placeholder="name@email.de">
-
+<label for="cf-msg">Nachricht</label>
+<textarea id="cf-msg" rows="5" name="nachricht" placeholder="Wunschtermin, gewünschtes Paket, Zustand des Fahrzeugs …"></textarea>
 </div>
 
-<div class="input-group">
+<input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
 
-<label>
+<p class="form-hint">* Pflichtfeld. Bitte gib Telefon oder E-Mail an. Deine Auswahl aus dem Konfigurator wird automatisch mitgesendet.</p>
 
-Fahrzeug
+<button type="submit" class="button-primary">Unverbindlich anfragen</button>
 
-</label>
+<p class="form-privacy">Deine Angaben verwenden wir nur zur Bearbeitung deiner Anfrage. Die Übermittlung erfolgt über den Dienst FormSubmit. Details in der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a>.</p>
 
-<input
-type="text"
-name="fahrzeug"
-placeholder="z. B. Audi A4">
-
-</div>
-
-<div class="input-group">
-
-<label>
-
-Nachricht
-
-</label>
-
-<textarea
-rows="6"
-name="nachricht"
-placeholder="Erzähl uns etwas über dein Fahrzeug..."></textarea>
-
-</div>
-
-<button
-type="submit"
-class="button-primary">
-
-Anfrage senden
-
-</button>
+<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
 
 </form>
 
@@ -1244,23 +1203,24 @@ Anfrage senden
 <p>Du möchtest lieber direkt schreiben? Kein Problem.</p>
 
 <a
-href="https://wa.me/4915908445660?text=Hallo,%20ich%20interessiere%20mich%20für%20eine%20Fahrzeugaufbereitung."
+href="https://wa.me/4915908445660?text=Hallo,%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Fahrzeugaufbereitung."
 target="_blank"
+rel="noopener"
 class="whatsapp-big">
 
-💬 WhatsApp schreiben
+WhatsApp schreiben
 
 </a>
 
 <div class="contact-info">
 
-<div>📞 01590 8445660</div>
+<a href="tel:+4915908445660"><span>Telefon</span>01590 8445660</a>
 
-<div>📧 autoreinigung.yilmaz@gmx.de</div>
+<a href="mailto:autoreinigung.yilmaz@gmx.de"><span>E-Mail</span>autoreinigung.yilmaz@gmx.de</a>
 
-<div>📍 Bad Bramstedt</div>
+<div><span>Standort</span>Bad Bramstedt &amp; Umgebung</div>
 
-<div>🕒 Antwort meist innerhalb weniger Stunden</div>
+<div><span>Antwortzeit</span>meist innerhalb weniger Stunden</div>
 
 </div>
 
@@ -1268,7 +1228,7 @@ class="whatsapp-big">
 
 <div class="contact-card">
 
-<h3>Warum Autoreinigung Yılmaz?</h3>
+<h3>Warum Autoreinigung Yilmaz?</h3>
 
 <div class="contact-features">
 
@@ -1296,9 +1256,7 @@ class="whatsapp-big">
 
 <div class="footer-brand">
 
-<img
-src="assets/images/logo.png"
-alt="Logo">
+<img src="assets/images/logo.png" alt="Autoreinigung Yilmaz Logo" width="160" height="160" loading="lazy">
 
 <p>
 
@@ -1345,55 +1303,23 @@ Kontakt</a>
 
 <div class="footer-services">
 
-<h3>
+<h3>Leistungen</h3>
 
-Leistungen
-
-</h3>
-
-<p>
-
-Innenreinigung</p>
-
-<p>
-
-Außenaufbereitung</p>
-
-<p>
-
-Premium Paket</p>
-
-<p>
-
-Ozonbehandlung</p>
+<a href="aussenaufbereitung.html">Außenaufbereitung</a>
+<a href="innenaufbereitung.html">Innenaufbereitung</a>
+<a href="motorraum.html">Motorraumaufbereitung</a>
+<a href="index.html#preise">Showroom Detailing Paket</a>
 
 </div>
 
 <div class="footer-contact">
 
-<h3>
+<h3>Kontakt</h3>
 
-Kontakt
-
-</h3>
-
-<p>
-
-01590 8445660
-
-</p>
-
-<p>
-
-autoreinigung.yilmaz@gmx.de
-
-</p>
-
-<p>
-
-@autoreinigung.yilmaz
-
-</p>
+<a href="tel:+4915908445660">01590 8445660</a>
+<a href="mailto:autoreinigung.yilmaz@gmx.de">autoreinigung.yilmaz@gmx.de</a>
+<a href="https://www.instagram.com/autoreinigung.yilmaz/" target="_blank" rel="noopener">Instagram: @autoreinigung.yilmaz</a>
+<p>Bad Bramstedt</p>
 
 </div>
 
@@ -1403,68 +1329,23 @@ autoreinigung.yilmaz@gmx.de
 
 <p>
 
-© 2026 Autoreinigung Yilmaz.
-Alle Rechte vorbehalten.
+© 2026 Autoreinigung Yilmaz · Inhaber Abdullah Yilmaz · Bad Bramstedt
 
 </p>
 
 <div class="footer-legal">
 <a href="impressum.html">Impressum</a>
 <a href="datenschutz.html">Datenschutz</a>
+<a href="#" data-cookie-settings>Cookie-Einstellungen</a>
 </div>
 
 </div>
 
 </footer>
-<div class="cookie-banner" id="cookieBanner">
+<button id="backToTop" class="back-to-top" type="button" aria-label="Nach oben scrollen">↑</button>
 
-<div class="cookie-content">
-
-<h3>
-
-Cookies
-
-</h3>
-
-<p>
-
-Diese Website verwendet Cookies für die Darstellung und zukünftige Funktionen.
-
-</p>
-
-<div class="cookie-buttons">
-
-<button
-id="acceptCookies"
-class="button-primary">
-
-Akzeptieren
-
-</button>
-
-<button
-id="declineCookies"
-class="button-secondary">
-
-Ablehnen
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
-<button
-id="backToTop"
-class="back-to-top">
-
-↑
-
-</button>
-
-<script src="script.js"></script>
+<script src="assets/js/consent.js" defer></script>
+<script src="script.js" defer></script>
 
 </div>
 

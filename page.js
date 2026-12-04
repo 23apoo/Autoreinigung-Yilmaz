@@ -82,36 +82,6 @@ if (back) {
 }
 
 // ================================
-// COOKIE BANNER
-// ================================
-
-const cookieBanner = document.getElementById("cookieBanner");
-
-if (cookieBanner) {
-
-    if (localStorage.getItem("cookiesAccepted")) {
-        cookieBanner.style.display = "none";
-    }
-
-    const acceptBtn = document.getElementById("acceptCookies");
-    const declineBtn = document.getElementById("declineCookies");
-
-    if (acceptBtn) {
-        acceptBtn.onclick = () => {
-            localStorage.setItem("cookiesAccepted", "true");
-            cookieBanner.style.display = "none";
-        };
-    }
-
-    if (declineBtn) {
-        declineBtn.onclick = () => {
-            cookieBanner.style.display = "none";
-        };
-    }
-
-}
-
-// ================================
 // SCROLL-IN ANIMATIONS
 // ================================
 
@@ -147,4 +117,3 @@ document.querySelectorAll(
     observer.observe(item);
 });
 
-console.log("Autoreinigung Yilmaz – Detailseite geladen.");

@@ -3945,3 +3945,128 @@ scroll-margin-top:130px;
 min-width:0;
 }
 }
+
+/* =====================================================
+   UPDATE 12/2026 – Rechtliches, Bewertungen, Formular
+===================================================== */
+
+/* Cookie-Banner: beide Optionen gleichwertig dargestellt */
+.cookie-content p a{color:var(--primary);text-decoration:underline}
+.cookie-buttons button{flex:1 1 160px;min-height:50px}
+.cookie-buttons .button-secondary{background:#fff;color:#050505;border-color:#fff}
+.cookie-buttons .button-primary,.cookie-buttons .button-secondary{font-weight:700}
+
+/* Google-Bewertung */
+.google-rating{
+display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:center;
+margin-top:22px;padding:12px 22px;border-radius:999px;
+border:1px solid var(--border);background:rgba(255,255,255,.03);
+transition:.3s;
+}
+.google-rating:hover{border-color:var(--primary)}
+.google-rating-score{font-weight:800;font-size:20px}
+.google-rating-stars{color:#ffd43b;letter-spacing:2px}
+.google-rating-text{color:var(--text2);font-size:14px}
+
+.review-card{margin:0;display:flex;flex-direction:column}
+.review-card blockquote{
+line-height:1.8;color:var(--text2);margin:0 0 30px;flex:1;font-style:normal;
+}
+.review-card figcaption{display:flex;flex-direction:column;gap:4px}
+.review-card figcaption span{font-size:13px;color:#888}
+.reviews-note{
+max-width:820px;margin:34px auto 0;text-align:center;
+font-size:13px;line-height:1.7;color:#888;
+}
+.reviews-note a{color:var(--text2);text-decoration:underline}
+
+/* Preis-Hinweis */
+.pricing-note{
+max-width:860px;margin:46px auto 0;text-align:center;
+color:var(--text2);font-size:15px;line-height:1.8;
+}
+.pricing-note p{margin-bottom:10px}
+.pricing-note p:first-child{color:#fff;font-weight:600}
+.pricing-note .button-secondary{display:inline-block;margin-top:18px}
+.teaser-note{font-size:13px;color:#888;margin:-6px 0 16px}
+.button-block{display:block;text-align:center}
+.button-secondary.button-block{margin-bottom:14px}
+
+/* Formular */
+.input-row{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
+.form-hint{font-size:13px;color:#888;margin:4px 0 20px;line-height:1.6}
+.form-privacy{font-size:13px;color:#888;margin-top:16px;line-height:1.6}
+.form-privacy a{color:var(--text2);text-decoration:underline}
+.form-status{margin-top:16px;font-size:15px;line-height:1.6;border-radius:14px}
+.form-status:empty{display:none}
+.form-status.success{padding:14px 18px;background:rgba(37,211,102,.12);border:1px solid rgba(37,211,102,.4);color:#b8f5cf}
+.form-status.error{padding:14px 18px;background:rgba(255,80,80,.1);border:1px solid rgba(255,80,80,.4);color:#ffc2c2}
+#contactForm button[type="submit"]:disabled{opacity:.6;cursor:wait}
+
+/* Kontaktinfos */
+.contact-info a,.contact-info div{display:flex;flex-direction:column;gap:2px}
+.contact-info span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--primary)}
+.contact-info a:hover{color:var(--primary)}
+
+/* Footer */
+.footer-services a,.footer-contact a{color:var(--text2);transition:.3s;display:block;line-height:1.8;word-break:break-word}
+.footer-services a:hover,.footer-contact a:hover{color:var(--primary)}
+.footer-legal{flex-wrap:wrap;justify-content:center}
+
+/* Rechtstexte */
+.legal-meta{color:#888;font-size:14px;margin-bottom:10px}
+.legal-content a{color:var(--primary);text-decoration:underline;word-break:break-word}
+
+/* Barrierefreiheit */
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+@media (prefers-reduced-motion: reduce){
+*{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+
+@media (max-width:768px){
+.input-row{grid-template-columns:1fr;gap:0}
+.google-rating{padding:10px 18px}
+.pricing-note{font-size:14px;padding:0 4px}
+.cookie-banner{left:12px;right:12px;bottom:12px}
+.cookie-content{padding:22px;max-height:70vh;overflow:auto}
+.cookie-content p{font-size:14px;line-height:1.65;margin-bottom:18px}
+}
+.contact-info{display:flex;flex-direction:column;gap:16px;color:var(--text2);margin-top:6px}
+.contact-info a,.contact-info div{margin-top:0!important;font-size:15px!important;overflow-wrap:anywhere}
+@media (max-width:768px){.contact-info a,.contact-info div{font-size:14px!important}}
+
+/* =====================================================
+   MOBILE-OPTIMIERUNG 12/2026
+===================================================== */
+input,textarea,select{font-family:inherit}
+h1,h2{overflow-wrap:break-word}
+h3,h4{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
+
+@media (max-width:640px){
+.hero-content{padding-top:24px}
+.pricing-grid,.reviews-grid{grid-template-columns:1fr!important;gap:18px!important}
+.price-card h3{font-size:20px}
+.review-card{padding:28px!important}
+.review-card blockquote{font-size:15px;line-height:1.7;margin-bottom:22px}
+.contact-wrapper{grid-template-columns:1fr!important;gap:22px!important}
+.contact-card{margin-bottom:22px}
+.input-group input,.input-group textarea{font-size:16px!important}
+.footer-top{grid-template-columns:1fr 1fr!important;gap:34px 20px!important}
+.footer-brand{grid-column:1/-1}
+.footer-brand img{width:110px}
+.footer-services a,.footer-contact a,.footer-links a{font-size:14px}
+.footer-contact{grid-column:1/-1}
+.experience-content h3{font-size:16px}
+.about p{font-size:16px;line-height:1.75}
+.google-rating{gap:8px}
+.google-rating-text{flex-basis:100%;text-align:center}
+}
+@media (max-width:640px){
+.about{grid-template-columns:1fr!important;display:grid!important;gap:28px!important}
+.about-right{order:-1}
+.about-right img{width:100%;max-height:420px;object-fit:cover;border-radius:22px}
+.about-features{grid-template-columns:1fr 1fr!important}
+.about-features div{font-size:13px}
+.about h2{font-size:32px!important;line-height:1.15}
+}

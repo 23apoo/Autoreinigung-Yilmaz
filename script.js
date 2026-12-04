@@ -281,32 +281,6 @@ extra.addEventListener("change",updatePrice);
 updatePrice();
 
 // ================================
-// COOKIE BANNER
-// ================================
-
-const cookieBanner=document.getElementById("cookieBanner");
-
-if(localStorage.getItem("cookiesAccepted")){
-
-cookieBanner.style.display="none";
-
-}
-
-document.getElementById("acceptCookies").onclick=()=>{
-
-localStorage.setItem("cookiesAccepted","true");
-
-cookieBanner.style.display="none";
-
-};
-
-document.getElementById("declineCookies").onclick=()=>{
-
-cookieBanner.style.display="none";
-
-};
-
-// ================================
 // SMOOTH SCROLL TO CONTACT
 // ================================
 
@@ -335,21 +309,50 @@ behavior:"smooth"
 // ================================
 
 const contactForm=document.getElementById("contactForm");
+const formStatus=document.getElementById("formStatus");
+
+function showFormStatus(type, text){
+    if(!formStatus) return;
+    formStatus.className = "form-status " + type;
+    formStatus.textContent = text;
+}
+
+if(contactForm){
 
 contactForm.addEventListener("submit", async (e) => {
 
 e.preventDefault();
 
+const phone = contactForm.telefon.value.trim();
+const email = contactForm.email.value.trim();
+
+if(!phone && !email){
+    showFormStatus("error", "Bitte gib eine Telefonnummer oder E-Mail-Adresse an, damit wir dich erreichen können.");
+    contactForm.telefon.focus();
+    return;
+}
+
 const submitBtn = contactForm.querySelector('button[type="submit"]');
 const originalLabel = submitBtn.textContent;
 
 submitBtn.disabled = true;
-submitBtn.textContent = "Wird gesendet...";
+submitBtn.textContent = "Wird gesendet …";
+showFormStatus("", "");
 
 try {
 
 const formData = new FormData(contactForm);
-formData.append("_subject", "Neue Anfrage über die Website");
+
+// Konfigurator-Auswahl mitsenden, damit die Anfrage vollständig ist
+const cfg = [
+    "Fahrzeugklasse: " + (vehicleOutput ? vehicleOutput.textContent.trim() : "-"),
+    "Paket: " + (packageOutput ? packageOutput.textContent.trim() : "-"),
+    "Extras: " + (extrasOutput ? extrasOutput.textContent.trim() : "-"),
+    "Richtpreis: " + (priceOutput ? priceOutput.textContent.trim() : "-")
+].join(" | ");
+formData.append("konfigurator", cfg);
+
+formData.append("_subject", "Neue Anfrage über autoyilmaz.de");
 formData.append("_template", "table");
 formData.append("_captcha", "false");
 
@@ -361,13 +364,13 @@ const response = await fetch("https://formsubmit.co/ajax/autoreinigung.yilmaz@gm
 
 if (!response.ok) throw new Error("Senden fehlgeschlagen");
 
-alert("Vielen Dank! Deine Anfrage wurde erfolgreich gesendet. Wir melden uns schnellstmöglich.");
+showFormStatus("success", "Vielen Dank! Deine Anfrage ist angekommen. Wir melden uns schnellstmöglich bei dir.");
 
 contactForm.reset();
 
 } catch (err) {
 
-alert("Da ist leider etwas schiefgelaufen. Bitte versuch es erneut oder schreib uns direkt per WhatsApp.");
+showFormStatus("error", "Das hat leider nicht geklappt. Bitte versuch es erneut oder schreib uns direkt per WhatsApp oder Telefon.");
 
 } finally {
 
@@ -377,6 +380,8 @@ submitBtn.textContent = originalLabel;
 }
 
 });
+
+}
 
 // ================================
 // SCROLL ANIMATIONS
@@ -434,15 +439,22 @@ observer.observe(item);
 // PARALLAX HERO
 // ================================
 
+const heroVideo=document.getElementById("heroVideo");
+const reduceMotion=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if(heroVideo && !reduceMotion && window.innerWidth>768){
+
 window.addEventListener("scroll",()=>{
 
 const y=window.scrollY;
 
-const video=document.getElementById("heroVideo");
+if(y<window.innerHeight){
+heroVideo.style.transform=`scale(1.08) translateY(${y*0.18}px)`;
+}
 
-video.style.transform=`scale(1.08) translateY(${y*0.18}px)`;
+},{passive:true});
 
-});
+}
 
 // ================================
 // NAVBAR BACKGROUND
@@ -470,7 +482,6 @@ nav.style.backdropFilter="blur(20px)";
 // END
 // ================================
 
-console.log("Autoreinigung Yilmaz erfolgreich geladen.");
 
 if (hasGSAP) {
 
