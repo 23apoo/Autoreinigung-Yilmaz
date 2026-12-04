@@ -69,10 +69,7 @@
         el.innerHTML =
             '<div class="cookie-content">' +
             '<h3>Datenschutz-Einstellungen</h3>' +
-            '<p>Wir möchten mit Google Analytics auswerten, wie unsere Website genutzt wird, um sie zu verbessern. ' +
-            'Dafür setzen wir Cookies und übertragen Daten an Google – aber nur, wenn du zustimmst. ' +
-            'Du kannst deine Entscheidung jederzeit unter „Cookie-Einstellungen“ ändern. ' +
-            'Mehr dazu in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' +
+            '<p>Wir nutzen Google Analytics, um die Website zu verbessern. Cookies setzen wir nur mit deiner Zustimmung. Ändern kannst du das jederzeit unter „Cookie-Einstellungen“. Mehr in der <a href="datenschutz.html">Datenschutzerklärung</a>.</p>' +
             '<div class="cookie-buttons">' +
             '<button type="button" class="button-primary" data-consent="granted">Akzeptieren</button>' +
             '<button type="button" class="button-secondary" data-consent="denied">Ablehnen</button>' +

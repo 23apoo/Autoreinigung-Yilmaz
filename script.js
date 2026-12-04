@@ -347,7 +347,7 @@ if(!name){
 }
 
 if(!phone && !email){
-    showFormStatus("error","Bitte gib eine Telefonnummer oder E-Mail-Adresse an, damit wir dich erreichen können.");
+    showFormStatus("error","Bitte Telefon oder E-Mail angeben.");
     contactForm.telefon.focus();
     return;
 }
@@ -370,12 +370,12 @@ const lines = [
 ].filter(l => l !== null).join("\n");
 
 if(sendVia==="email"){
-    const subject = "Anfrage Fahrzeugaufbereitung – " + name;
+    const subject = "Anfrage Fahrzeugaufbereitung: " + name;
     window.location.href = "mailto:" + MAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines);
-    showFormStatus("success","Dein E-Mail-Programm wurde mit deiner Anfrage geöffnet. Bitte dort noch auf „Senden“ tippen. Falls sich nichts geöffnet hat, schreib uns an " + MAIL_TO + ".");
+    showFormStatus("success","Dein Mailprogramm ist geöffnet. Bitte dort auf „Senden“ tippen.");
 }else{
     window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(lines), "_blank", "noopener");
-    showFormStatus("success","WhatsApp wurde mit deiner Anfrage geöffnet. Bitte dort noch auf „Senden“ tippen.");
+    showFormStatus("success","WhatsApp ist geöffnet. Bitte dort auf „Senden“ tippen.");
 }
 
 });
