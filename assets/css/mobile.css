@@ -1,0 +1,246 @@
+/* =====================================================
+   MOBILE-LAYOUT (bis 760 px Breite)
+   Wird NACH style.css geladen und vereinheitlicht
+   Abstände, Schriftgrößen und Raster auf dem Handy.
+===================================================== */
+
+@media (max-width: 760px) {
+
+  /* ---------- Grundlagen ---------- */
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-size: 16px; line-height: 1.6; }
+  p { line-height: 1.65; }
+
+  main > section,
+  section.experience, section.configurator, section.reviews, section.stats,
+  section.pricing, section.gallery, section.about-section, section.contact,
+  section.service-detail {
+    padding: 72px 20px !important;
+    margin: 0 !important;
+    min-height: 0 !important;
+  }
+
+  /* Einheitliche Abschnitts-Köpfe */
+  .section-head, .experience-header {
+    text-align: center !important;
+    margin: 0 auto 36px !important;
+    max-width: 520px;
+    padding: 0 !important;
+  }
+  .section-head > p, .experience-header > p, .section-tag, .page-hero .tag {
+    font-size: 12px !important;
+    letter-spacing: .22em !important;
+    margin-bottom: 12px !important;
+    color: var(--primary) !important;
+    font-weight: 600 !important;
+  }
+  .section-head h2, .experience-header h2,
+  .about h2, .cta-banner h2, .service-main h2 {
+    font-size: 30px !important;
+    line-height: 1.15 !important;
+    letter-spacing: -.01em !important;
+    margin: 0 0 14px !important;
+  }
+  .section-head > span, .experience-header > span {
+    display: block;
+    font-size: 15px !important;
+    line-height: 1.6 !important;
+    color: var(--text2) !important;
+    max-width: 36ch;
+    margin: 0 auto !important;
+  }
+
+  /* Buttons: gut tippbar, einheitlich */
+  .button-primary, .button-secondary {
+    min-height: 52px;
+    padding: 15px 24px !important;
+    font-size: 16px !important;
+    border-radius: 16px !important;
+    display: inline-flex !important;
+    align-items: center; justify-content: center;
+    text-align: center;
+  }
+
+  /* ---------- Navigation ---------- */
+  nav { left: 12px !important; right: 12px !important; width: auto !important; transform: none !important; top: 12px !important; padding: 12px 16px !important; border-radius: 18px !important; }
+  .brand-top { font-size: 10px !important; letter-spacing: .32em !important; }
+  .brand-bottom { font-size: 26px !important; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    height: auto !important;
+    min-height: 100svh !important;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 !important;
+  }
+  .hero-content {
+    position: relative !important;
+    inset: auto !important;
+    transform: none !important;
+    padding: 130px 20px 96px !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+  .hero-top { font-size: 11px !important; letter-spacing: .2em !important; margin-bottom: 14px !important; }
+  .hero-content h1 { font-size: 44px !important; line-height: 1.04 !important; margin-bottom: 18px !important; }
+  .hero-text { font-size: 16px !important; line-height: 1.6 !important; max-width: 34ch; margin-bottom: 26px !important; color: rgba(255,255,255,.82) !important; }
+  .hero-buttons { display: grid !important; grid-template-columns: 1fr; gap: 12px !important; width: 100%; }
+  .hero-buttons a { width: 100%; }
+  .hero-badge {
+    display: inline-flex !important; flex-direction: row !important; align-items: center; gap: 10px !important;
+    margin-top: 22px !important; padding: 10px 16px !important; border-radius: 999px !important;
+    width: auto !important; max-width: 100%;
+  }
+  .hero-badge-stars { font-size: 13px !important; letter-spacing: 1px; }
+  .hero-badge-text { font-size: 13px !important; white-space: normal; }
+  .hero-hotspots, .scroll-indicator { display: none !important; }
+  .hero-marquee { bottom: 0 !important; padding: 14px 0 !important; }
+  .hero-marquee-track span { font-size: 11px !important; letter-spacing: .18em !important; }
+
+  /* ---------- Leistungen ---------- */
+  .experience-grid { display: grid !important; grid-template-columns: 1fr !important; gap: 16px !important; }
+  .experience-card { display: grid !important; grid-template-columns: 120px 1fr; border-radius: 20px !important; overflow: hidden; min-height: 0 !important; }
+  .experience-image { height: 100% !important; min-height: 150px; }
+  .experience-image img { width: 100%; height: 100% !important; object-fit: cover; }
+  .experience-content { padding: 18px 18px 20px !important; display: flex; flex-direction: column; }
+  .experience-content h3 { font-size: 17px !important; line-height: 1.25 !important; margin-bottom: 8px !important; hyphens: manual !important; }
+  .experience-content p { font-size: 14px !important; line-height: 1.55 !important; margin-bottom: 14px !important; color: var(--text2) !important; }
+  .experience-content a { align-self: flex-start; font-size: 14px !important; padding: 9px 16px !important; }
+
+  /* ---------- Preisrechner ---------- */
+  .configurator-wrapper { display: grid !important; grid-template-columns: 1fr !important; gap: 24px !important; }
+  .config-left h3 { font-size: 18px !important; margin: 28px 0 12px !important; }
+  .config-left h3:first-child { margin-top: 0 !important; }
+  .config-left h3 small { font-size: 14px; font-weight: 400; color: var(--text2); }
+  .vehicle-grid, .package-grid { display: grid !important; grid-template-columns: 1fr !important; gap: 10px !important; }
+  .vehicle, .package {
+    width: 100% !important; min-height: 56px; padding: 14px 18px !important;
+    text-align: left !important; font-size: 16px !important; border-radius: 14px !important;
+    display: flex !important; flex-direction: column; align-items: flex-start !important; justify-content: center; gap: 2px;
+  }
+  .vehicle span { font-size: 13px !important; opacity: .75; }
+  .extras-grid { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  .extras-grid label { font-size: 14px !important; padding: 14px !important; border-radius: 14px !important; min-height: 52px; display: flex !important; align-items: center; gap: 10px; }
+  .summary-card { padding: 24px 20px !important; border-radius: 20px !important; }
+  .summary-card h3 { font-size: 18px !important; margin-bottom: 8px !important; }
+  .summary-row { font-size: 15px !important; gap: 12px; padding: 12px 0 !important; }
+  .summary-row strong { text-align: right; }
+  .summary-total h2 { font-size: 40px !important; }
+  .price-disclaimer { font-size: 13px !important; line-height: 1.6 !important; text-align: left !important; }
+  .summary-card .button-primary { width: 100%; }
+
+  /* ---------- Bewertungen ---------- */
+  .reviews-grid { grid-template-columns: 1fr !important; gap: 14px !important; }
+  .review-card { padding: 24px !important; border-radius: 20px !important; }
+  .review-card .stars { font-size: 16px !important; margin-bottom: 12px !important; }
+  .review-card blockquote { font-size: 15px !important; line-height: 1.65 !important; margin-bottom: 18px !important; }
+  .google-rating { margin-top: 18px !important; }
+  .reviews-note { font-size: 12px !important; margin-top: 24px !important; text-align: left !important; }
+
+  /* ---------- Zahlen ---------- */
+  section.stats { padding: 8px 20px 56px !important; display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 12px !important; }
+  .stat { padding: 22px 12px !important; border-radius: 18px !important; }
+  .stat h2 { font-size: 30px !important; margin-bottom: 4px !important; }
+  .stat p { font-size: 13px !important; line-height: 1.4 !important; }
+
+  /* ---------- Preise ---------- */
+  .pricing-grid { grid-template-columns: 1fr !important; gap: 16px !important; }
+  .price-card { padding: 26px 22px !important; border-radius: 20px !important; position: relative; }
+  .price-card h3 { font-size: 20px !important; line-height: 1.25 !important; margin-bottom: 6px !important; }
+  .price-card h4 { font-size: 32px !important; margin-bottom: 16px !important; }
+  .price-card li { font-size: 15px !important; line-height: 1.5 !important; margin-bottom: 8px !important; }
+  .pricing-note { font-size: 14px !important; text-align: left !important; margin-top: 28px !important; }
+  .pricing-note .button-secondary { width: 100%; }
+
+  /* ---------- Galerie ---------- */
+  .before-after { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 12px !important; margin: 0 !important; }
+  .before-card, .after-card { border-radius: 18px !important; overflow: hidden; min-height: 0 !important; height: auto !important; }
+  .before-card .image, .after-card .image { height: auto !important; aspect-ratio: 3 / 4; }
+  .before-card img, .after-card img { width: 100%; height: 100% !important; object-fit: cover; }
+  .before-card h3, .after-card h3 { font-size: 15px !important; padding: 12px 14px !important; margin: 0 !important; }
+
+  /* ---------- Über mich ---------- */
+  .about { display: grid !important; grid-template-columns: 1fr !important; gap: 28px !important; padding: 0 !important; margin: 0 !important; }
+  .about-right { order: -1; }
+  .about-right img { width: 100% !important; height: auto !important; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 22px !important; max-height: 460px; }
+  .about-left p:not(.section-tag) { font-size: 16px !important; line-height: 1.7 !important; color: var(--text2); margin-bottom: 14px !important; }
+  .about-features { display: grid !important; grid-template-columns: 1fr 1fr !important; gap: 10px !important; margin-top: 18px !important; }
+  .about-features div { font-size: 14px !important; padding: 12px 14px !important; border-radius: 14px !important; }
+
+  /* ---------- Kontakt ---------- */
+  .contact-wrapper { grid-template-columns: 1fr !important; gap: 16px !important; }
+  .contact-left, .contact-card { padding: 22px 20px !important; border-radius: 20px !important; margin: 0 !important; }
+  .contact-right { display: grid; gap: 16px; }
+  .contact-card h3 { font-size: 18px !important; margin-bottom: 6px !important; }
+  .contact-card > p { font-size: 15px !important; color: var(--text2); }
+  .contact-features div { font-size: 15px !important; margin-top: 10px !important; }
+  .whatsapp-big { font-size: 16px !important; margin: 18px 0 !important; min-height: 52px; }
+  .input-group { margin-bottom: 16px !important; }
+  .input-group label { font-size: 14px !important; margin-bottom: 6px !important; }
+  .input-group input, .input-group textarea { font-size: 16px !important; padding: 14px 16px !important; border-radius: 14px !important; }
+  .form-actions { display: grid !important; grid-template-columns: 1fr; gap: 10px !important; }
+  .form-actions button { width: 100%; }
+  .form-hint, .form-privacy { font-size: 13px !important; }
+
+  /* ---------- Footer ---------- */
+  footer { padding: 56px 20px 32px !important; }
+  .footer-top { grid-template-columns: 1fr 1fr !important; gap: 32px 20px !important; margin-bottom: 36px !important; }
+  .footer-brand, .footer-contact { grid-column: 1 / -1; }
+  .footer-brand img { width: 96px !important; height: auto !important; background: transparent !important; border-radius: 14px; margin-bottom: 14px !important; }
+  .footer-brand p { font-size: 15px !important; max-width: 32ch; }
+  .footer-links h3, .footer-services h3, .footer-contact h3 { font-size: 15px !important; margin-bottom: 8px !important; }
+  .footer-links a, .footer-services a, .footer-contact a, .footer-contact p { font-size: 14px !important; line-height: 1.5 !important; hyphens: none !important; word-break: normal !important; overflow-wrap: anywhere; }
+  .footer-links, .footer-services { gap: 10px !important; }
+  .footer-bottom { font-size: 13px !important; gap: 12px !important; }
+  .footer-legal { gap: 18px !important; }
+
+  /* ---------- Unterseiten ---------- */
+  .page-hero { padding: 120px 20px 48px !important; }
+  .page-hero h1 { font-size: 36px !important; line-height: 1.1 !important; hyphens: manual !important; margin-bottom: 16px !important; }
+  .page-hero .lead { font-size: 16px !important; line-height: 1.65 !important; }
+  .back-link { font-size: 14px !important; margin-bottom: 18px !important; display: inline-block; }
+  .service-detail { display: grid !important; grid-template-columns: 1fr !important; gap: 32px !important; padding-top: 48px !important; }
+  .service-main h2 { text-align: left; margin-top: 8px !important; }
+  .included-list { gap: 10px !important; margin-bottom: 40px !important; }
+  .included-list div { font-size: 15px !important; padding: 14px 16px !important; border-radius: 14px !important; }
+  .process-step h4 { font-size: 17px !important; }
+  .process-step p { font-size: 15px !important; }
+  .price-teaser { padding: 26px 22px !important; border-radius: 20px !important; }
+  .cta-banner { margin: 0 20px 56px !important; padding: 36px 22px !important; border-radius: 22px !important; }
+  .cta-banner .hero-buttons { margin-top: 20px; }
+  .legal-content { padding: 0 20px 56px !important; }
+  .legal-content h2 { font-size: 20px !important; margin-top: 28px !important; }
+  .legal-content p { font-size: 15px !important; }
+
+  /* Back-to-top nicht über Inhalte */
+  .back-to-top { width: 46px !important; height: 46px !important; right: 16px !important; bottom: 16px !important; }
+}
+
+/* Sehr kleine Handys (z. B. iPhone SE) */
+@media (max-width: 380px) {
+  .hero-content h1 { font-size: 38px !important; }
+  .section-head h2, .experience-header h2, .about h2 { font-size: 27px !important; }
+  .experience-card { grid-template-columns: 100px 1fr; }
+  .extras-grid { grid-template-columns: 1fr !important; }
+}
+
+/* Empfehlungs-Label auf der Preiskarte (alle Größen) */
+.price-label {
+  display: inline-block; margin-bottom: 12px; padding: 5px 12px; border-radius: 999px;
+  font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase;
+  background: rgba(24,212,255,.12); color: var(--primary); border: 1px solid rgba(24,212,255,.35);
+}
+.config-left h3 small { font-weight: 400; color: var(--text2); font-size: .8em; }
+
+@media (max-width: 760px) {
+  section.gallery { padding-bottom: 24px !important; }
+  .about-right { width: 100% !important; max-width: 100% !important; }
+  .about-right img { width: 100% !important; max-width: 100% !important; }
+}
+@media (max-width: 760px) {
+  .price-teaser .button-block, .cta-banner .hero-buttons a { width: 100% !important; display: flex !important; }
+  .footer-legal { flex-direction: row !important; flex-wrap: wrap; justify-content: center; }
+}
