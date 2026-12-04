@@ -15,11 +15,15 @@
     topbar.classList.toggle("is-solid", y > 40);
     if (dock) dock.classList.toggle("is-visible", y > heroEnd && !contactVisible);
   }
-  if ("IntersectionObserver" in window && contact) {
-    new IntersectionObserver(function (entries) {
-      contactVisible = entries[0].isIntersecting;
+  // Leiste ausblenden, sobald Kontakt oder Footer im Bild sind
+  const quiet = new Set();
+  if ("IntersectionObserver" in window) {
+    const io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.isIntersecting ? quiet.add(en.target) : quiet.delete(en.target); });
+      contactVisible = quiet.size > 0;
       onScroll();
-    }, { threshold: 0.15 }).observe(contact);
+    }, { threshold: 0 });
+    [contact, document.querySelector(".footer"), document.getElementById("preise")].forEach(function (el) { if (el) io.observe(el); });
   }
   window.addEventListener("scroll", onScroll, { passive: true });
   onScroll();

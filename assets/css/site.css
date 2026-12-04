@@ -299,3 +299,26 @@ button { font: inherit; color: inherit; }
 .total-row strong { font-size: 40px; }
 @media (min-width: 760px) { .total-row strong { font-size: 52px; } .hero-actions .btn { padding: 0 24px; font-size: 16px; } }
 .about-photo { object-position: 28% 72%; }
+
+/* Runde 2 */
+.compare { aspect-ratio: 16 / 10; }
+@media (min-width: 760px) { .compare-wrap { max-width: 760px; } .compare { aspect-ratio: 16 / 9; } }
+
+.perks { list-style: none; padding: 0; margin: 18px 0 16px; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.perks li { background: var(--ink); border: 1px solid var(--line); border-radius: var(--r-md); padding: 12px 14px; }
+.perks strong { display: block; font-size: 14px; margin-bottom: 2px; }
+.perks span { display: block; font-size: 12px; line-height: 1.45; color: var(--mist); }
+@media (min-width: 760px) { .perks { gap: 12px; } .perks li { padding: 16px; } .perks strong { font-size: 15px; } .perks span { font-size: 13px; } }
+
+.dock { left: auto; right: 12px; bottom: 12px; width: auto; grid-template-columns: auto auto; padding: 6px; border-radius: 999px; }
+.dock .btn { min-height: 40px; padding: 0 16px; font-size: 14px; border-radius: 999px; }
+
+/* Laufband oben und unten */
+.band { overflow: hidden; border-block: 1px solid var(--line); background: var(--ink); padding: 13px 0; }
+.band-bottom { background: var(--panel); }
+.band-track { display: flex; width: max-content; animation: band 38s linear infinite; }
+.band-bottom .band-track { animation-direction: reverse; }
+.band span { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; white-space: nowrap; color: var(--chrome); }
+.band i { font-style: normal; color: var(--aqua); margin: 0 18px; font-size: 11px; }
+@keyframes band { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .band-track { animation: none; } }
