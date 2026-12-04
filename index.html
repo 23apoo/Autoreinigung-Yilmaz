@@ -45,1105 +45,248 @@
 
 <meta name="theme-color" content="#000000">
 
-<link rel="preload" href="assets/images/aussen.jpg" as="image">
 <link rel="stylesheet" href="assets/fonts/fonts.css">
-
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="assets/css/mobile.css">
-<script src="assets/js/gsap.min.js" defer></script>
-
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/consent.js" defer></script>
+<script src="assets/js/site.js" defer></script>
 </head>
 
 <body>
 
-<div id="loader">
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
 
-<div class="loader-logo">
-
-<img src="assets/images/logo.png" alt="Autoreinigung Yilmaz Logo" width="160" height="160" loading="lazy">
-
-</div>
-
-<div class="loader-line">
-
-<div class="loader-progress"></div>
-
-</div>
-
-</div>
-
-<div class="page">
-
-<header class="hero">
-
-<video
-  id="heroVideo"
-  autoplay
-  muted
-  loop
-  playsinline
-  preload="metadata"
-  poster="assets/images/aussen.jpg"
-  aria-hidden="true">
-
-  <source src="assets/images/rs7.mp4" type="video/mp4">
-
-</video>
-
-<div class="hero-dark"></div>
-
-<nav>
-
-    <div class="nav-left">
-        <a href="#" class="brand">
-            <span class="brand-top">AUTOREINIGUNG</span>
-            <span class="brand-bottom">YILMAZ</span>
-        </a>
-    </div>
-
-    <div class="nav-center">
-        <a href="#experience">Leistungen</a>
-        <a href="#preise">Preise</a>
-        <a href="#galerie">Galerie</a>
-        <a href="#ueber-apo">Über uns</a>
-        <a href="#kontakt">Kontakt</a>
-    </div>
-
-    <div class="nav-right">
-        <a href="#kontakt" class="nav-button">
-            Termin
-        </a>
-        <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen" aria-expanded="false">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-    </div>
-
-</nav>
-
-<div class="nav-mobile" id="navMobile">
-    <a href="#experience">Leistungen</a>
+<header class="topbar" id="topbar">
+  <a class="wordmark" href="#top" aria-label="Autoreinigung Yilmaz, zur Startseite">
+    <small>Autoreinigung</small>
+    <span>Yilmaz</span>
+  </a>
+  <nav class="topnav" aria-label="Hauptnavigation">
+    <a href="#leistungen">Leistungen</a>
     <a href="#preise">Preise</a>
-    <a href="#galerie">Galerie</a>
-    <a href="#ueber-apo">Über uns</a>
-    <a href="#kontakt">Kontakt</a>
-    <a href="#kontakt" class="nav-mobile-cta">Termin buchen</a>
-</div>
-
-<div class="hero-content">
-
-<p class="hero-top">FAHRZEUGAUFBEREITUNG IN BAD BRAMSTEDT</p>
-
-<h1>
-
-<span class="word gradient-word">Perfektion</span><br>
-<span class="word">bis</span> <span class="word">ins</span> <span class="word">Detail.</span>
-
-</h1>
-
-<p class="hero-text">Professionelle Aufbereitung in Handarbeit.</p>
-
-<div class="hero-buttons">
-
-<a
-href="#kontakt"
-class="button-primary">Termin anfragen</a>
-
-<a
-href="#experience"
-class="button-secondary">Preise ansehen</a>
-
-</div>
-
-<div class="hero-badge">
-
-<span class="hero-badge-stars">★★★★★</span>
-
-<span class="hero-badge-text">5,0 bei Google · 60+ Fahrzeuge</span>
-
-</div>
-
-</div>
-<div class="hero-hotspots">
-
-<div class="hotspot hotspot-car" data-target="aussen">
-
-<div class="hotspot-ring"></div>
-
-<div class="hotspot-core"></div>
-
-<div class="hotspot-label">
-
-Außenaufbereitung
-
-</div>
-
-</div>
-
-<div class="hotspot hotspot-interior" data-target="innen">
-
-<div class="hotspot-ring"></div>
-
-<div class="hotspot-core"></div>
-
-<div class="hotspot-label">
-
-Innenaufbereitung
-
-</div>
-
-</div>
-
-<div class="hotspot hotspot-engine" data-target="motor">
-
-<div class="hotspot-ring"></div>
-
-<div class="hotspot-core"></div>
-
-<div class="hotspot-label">
-
-Motorraum
-
-</div>
-
-</div>
-
-<div class="hotspot hotspot-booking" data-target="konfigurator">
-
-<div class="hotspot-ring"></div>
-
-<div class="hotspot-core"></div>
-
-<div class="hotspot-label">
-
-Termin
-
-</div>
-
-</div>
-
-</div>
-
-<div class="hero-gradient"></div>
-
-<div class="hero-glow hero-glow-left"></div>
-
-<div class="hero-glow hero-glow-right"></div>
-
-<div class="hero-marquee">
-
-<div class="hero-marquee-track">
-
-<span>HANDARBEIT</span>
-<span class="dot">✦</span>
-<span>BAD BRAMSTEDT &amp; UMGEBUNG</span>
-<span class="dot">✦</span>
-<span>ABHOLSERVICE</span>
-<span class="dot">✦</span>
-<span>5,0 ★ BEI GOOGLE</span>
-<span class="dot">✦</span>
-<span>HANDARBEIT</span>
-<span class="dot">✦</span>
-<span>BAD BRAMSTEDT &amp; UMGEBUNG</span>
-<span class="dot">✦</span>
-<span>ABHOLSERVICE</span>
-<span class="dot">✦</span>
-<span>5,0 ★ BEI GOOGLE</span>
-<span class="dot">✦</span>
-
-</div>
-
-</div>
-
-<div class="scroll-indicator">
-
-<span>
-
-SCROLL
-
-</span>
-
-<div class="scroll-line">
-
-<div class="scroll-line-fill"></div>
-
-</div>
-
-</div>
-
+    <a href="#bewertungen">Bewertungen</a>
+    <a href="#ueber-apo">Über mich</a>
+  </nav>
+  <a class="btn btn-small" href="#kontakt">Anfragen</a>
 </header>
 
-<main>
-<section
-id="experience"
-class="experience">
-
-<div class="experience-header">
-
-<p>
-
-LEISTUNGEN </p>
-
-<h2>Unsere Leistungen</h2>
-
-<span>Alles in sorgfältiger Handarbeit.</span>
-
-</div>
-
-<div class="experience-grid">
-
-<div
-class="experience-card"
-id="aussen">
-
-<div class="experience-image">
-
-<img
-src="assets/images/aussen.jpg"
-alt="Außenaufbereitung"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="experience-content">
-
-<h3>
-
-Außenaufbereitung
-
-</h3>
-
-<p>
-
-Handwäsche, Felgen und Versiegelung.
-
-</p>
-
-<a href="aussenaufbereitung.html">
-
-Mehr erfahren
-
-</a>
-
-</div>
-
-</div>
-
-<div
-class="experience-card"
-id="innen">
-
-<div class="experience-image">
-
-<img
-src="assets/images/innen.jpg"
-alt="Innenaufbereitung"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="experience-content">
-
-<h3>
-
-Innenaufbereitung
-
-</h3>
-
-<p>
-
-Sitze, Teppiche und Kunststoffe. Inklusive Geruchsentfernung.
-
-</p>
-
-<a href="innenaufbereitung.html">
-
-Mehr erfahren
-
-</a>
-
-</div>
-
-</div>
-<div
-class="experience-card"
-id="motor">
-
-<div class="experience-image">
-
-<img
-src="assets/images/motor.jpg"
-alt="Motorraumaufbereitung"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<div class="experience-content">
-
-<h3>
-
-Motorraumaufbereitung
-
-</h3>
-
-<p>
-
-Schonende Reinigung und Pflege.
-
-</p>
-
-<a href="motorraum.html">
-
-Mehr erfahren
-
-</a>
-
-</div>
-
-</div>
-
-
-
-</div>
-
-</section>
-<section
-id="preise"
-class="pricing">
-
-<div class="section-head">
-
-<p>
-
-PREISE </p>
-
-<h2>Preise</h2>
-
-<span>Der genaue Preis hängt von Größe und Zustand ab.</span>
-
-</div>
-
-<div class="pricing-grid swipe">
-
-<div class="price-card">
-
-<h3>
-
-Innen oder Außen </h3>
-
-<h4>
-
-ab 69€
-
-</h4>
-
-<ul>
-
-<li>Innenraum oder Außen, du wählst</li>
-
-<li>Innen: Tiefenreinigung und Pflege</li>
-
-<li>Außen: Handwäsche und Felgen</li>
-
-<li>Geruchsentfernung oder Versiegelung</li>
-
-</ul>
-
-</div>
-
-<div class="price-card premium">
-
-<span class="price-label">Empfehlung</span>
-<h3>Innen &amp; Außen</h3>
-
-<h4>
-
-ab 129€
-
-</h4>
-
-<ul>
-
-<li>Innenraum und Außen komplett</li>
-
-<li>Tiefenreinigung und Lackpflege</li>
-
-<li>Felgen und Reifen</li>
-
-<li>Geruchsentfernung und Versiegelung</li>
-
-</ul>
-
-</div>
-
-<div class="price-card premium">
-
-<h3>
-
-Showroom Detailing Paket
-
-</h3>
-
-<h4>
-
-ab 299€
-
-</h4>
-
-<ul>
-
-<li>Alles aus Innen &amp; Außen</li>
-
-<li>Motorraum inklusive</li>
-
-<li>Ozonbehandlung inklusive</li>
-
-<li>Finish für maximalen Glanz</li>
-
-</ul>
-
-</div>
-
-</div>
-
-<p class="swipe-hint">Zur Seite wischen für mehr Pakete →</p>
-
-<div class="pricing-note">
-
-<p>Alle Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.</p>
-
-<p>Aufpreis: Mittelklasse +20 €, Groß +40 €.<br>Extras: Sitze +20 €, Tierhaare +30 €, Ozon +40 €, Abholung +20 €.</p>
-
-<a href="#konfigurator" class="button-secondary">Preis berechnen</a>
-
-</div>
-
-</section>
-<section
-id="konfigurator"
-class="configurator">
-
-<div class="section-head">
-
-<p>
-
-PREISRECHNER </p>
-
-<h2>Preis berechnen</h2>
-
-<span>Fahrzeug, Paket und Extras wählen.</span>
-
-</div>
-
-<div class="configurator-wrapper">
-
-<div class="config-left">
-
-<h3>1. Fahrzeuggröße</h3>
-
-<div class="vehicle-grid">
-
-<button class="vehicle active" data-price="0" data-label="Kleinwagen">
-
-Kleinwagen
-<span>z. B. VW Polo, Opel Corsa</span>
-
-</button>
-
-<button class="vehicle" data-price="20" data-label="Mittelklasse">
-
-Mittelklasse
-<span>z. B. Golf, Kombi, SUV</span>
-
-</button>
-
-<button class="vehicle" data-price="40" data-label="Groß">
-
-Groß
-<span>z. B. Van, Transporter</span>
-
-</button>
-
-</div>
-
-<h3>2. Paket</h3>
-
-<div class="package-grid">
-
-<button
-class="package active"
-data-price="69">
-
-Innen oder Außen
-
-</button>
-
-<button
-class="package"
-data-price="129">
-
-Innen &amp; Außen </button>
-
-<button
-class="package"
-data-price="299">
-
-Showroom Detailing Paket
-
-</button>
-
-</div>
-
-<h3>3. Extras <small>(optional)</small></h3>
-
-<div class="extras-grid">
-
-<label>
-
-<input
-type="checkbox"
-value="20">
-
-Sitzreinigung
-
-</label>
-
-<label>
-
-<input
-type="checkbox"
-value="30"> Tierhaarentfernung </label>
-
-<label>
-
-<input
-type="checkbox"
-value="40">
-
-Ozonbehandlung
-
-</label>
-
-<label>
-
-<input
-type="checkbox"
-value="20">
-
-Abholservice
-
-</label>
-
-</div>
-
-</div>
-
-<div class="config-right">
-
-<div class="summary-card">
-
-<h3>Deine Auswahl</h3>
-
-<div class="summary-row">
-
-<span>
-
-Fahrzeug
-
-</span>
-
-<strong id="vehicleOutput">
-
-Kleinwagen
-
-</strong>
-
-</div>
-
-<div class="summary-row">
-
-<span>
-
-Paket
-
-</span>
-
-<strong id="packageOutput">
-
-Innen oder Außen
-
-</strong>
-
-</div>
-
-<div class="summary-row">
-
-<span>
-
-Extras
-
-</span>
-
-<strong id="extrasOutput">
-
-Keine
-
-</strong>
-
-</div>
-
-<div class="summary-total">
-
-<span>
-
-Richtpreis ab
-
-</span>
-
-<h2 id="priceOutput">
-
-69 €
-
-</h2>
-
-</div>
-
-<p class="price-disclaimer">
-
-Unverbindlicher Richtpreis. Endpreis, gemäß § 19 UStG ohne Umsatzsteuer. Vor Auftragsbeginn bekommst du ein festes Angebot.
-
-</p>
-
-<a
-href="#kontakt"
-class="button-primary">Jetzt anfragen</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-<section
-class="reviews">
-
-<div class="section-head">
-
-<p>
-
-KUNDENSTIMMEN
-
-</p>
-
-<h2>Das sagen unsere Kunden</h2>
-
-<a class="google-rating" href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">
-<span class="google-rating-score">5,0</span>
-<span class="google-rating-stars" aria-hidden="true">★★★★★</span>
-<span class="google-rating-text">Auf Google ansehen →</span>
-</a>
-
-</div>
-
-<div class="reviews-grid swipe">
-
-<figure class="review-card">
-
-<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-
-<blockquote>
-
-„Ich habe dort sowohl meinen Porsche 911 Turbo S als auch meinen VW Polo reinigen lassen und bin mit dem Ergebnis bei beiden Fahrzeugen mehr als zufrieden. […] Man merkt sofort, dass hier mit viel Liebe zum Detail, Sorgfalt und Leidenschaft gearbeitet wird.“
-
-</blockquote>
-
-<figcaption><strong>Sidar E.</strong><span>Google-Rezension</span></figcaption>
-
-</figure>
-
-<figure class="review-card">
-
-<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-
-<blockquote>
-
-„Mein Golf 7 wurde bei Autoreinigung Yilmaz super aufbereitet und sieht wieder aus wie neu. Die Arbeit wurde sehr gründlich und professionell erledigt. […] Ich komme definitiv wieder.“
-
-</blockquote>
-
-<figcaption><strong>Malek N.</strong><span>Google-Rezension</span></figcaption>
-
-</figure>
-
-<figure class="review-card">
-
-<div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
-
-<blockquote>
-
-„Ich bin absolut begeistert vom Endergebnis. Mein Auto sieht wieder aus wie neu, selbst die hartnäckigsten Flecken wurden entfernt. […] Eine klare Weiterempfehlung meinerseits.“
-
-</blockquote>
-
-<figcaption><strong>Sara S.</strong><span>Google-Rezension</span></figcaption>
-
-</figure>
-
-</div>
-
-<p class="swipe-hint">Zur Seite wischen →</p>
-
-<p class="reviews-note">
-
-Gekürzte Auszüge aus Google. Die Bewertungen werden weder von uns noch von Google auf echte Kunden geprüft. Alle Rezensionen findest du auf <a href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">Google</a>.
-
-</p>
-
-</section>
-<section
-id="galerie"
-class="gallery">
-
-<div class="section-head">
-
-<p>
-
-GALERIE </p>
-
-<h2>Vorher und Nachher</h2>
-
-<span>Echte Ergebnisse aus unserer Arbeit.</span>
-
-</div>
-
-<div class="before-after">
-
-<div class="before-card">
-
-<div class="image">
-
-<img
-src="assets/images/before1.jpg"
-alt="Autositz vor der Innenaufbereitung"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<h3>
-
-Vorher
-
-</h3>
-
-</div>
-
-<div class="after-card">
-
-<div class="image">
-
-<img
-src="assets/images/after1.jpg"
-alt="Autositz nach der Innenaufbereitung"
-loading="lazy"
-decoding="async">
-
-</div>
-
-<h3>
-
-Nachher
-
-</h3>
-
-</div>
-
-</div>
-
+<section class="hero" id="top">
+  <video class="hero-media" autoplay muted loop playsinline preload="metadata" poster="assets/images/aussen.jpg" aria-hidden="true">
+    <source src="assets/images/rs7.mp4" type="video/mp4">
+  </video>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <p class="hero-place">Fahrzeugaufbereitung in Bad Bramstedt</p>
+    <h1>Perfektion<br>bis ins Detail.</h1>
+    <p class="hero-sub">Innen, außen und Motorraum. Alles in Handarbeit.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#kontakt">Termin anfragen</a>
+      <a class="btn btn-ghost" href="#preise">Preise ansehen</a>
+    </div>
+    <a class="hero-proof" href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">
+      <span class="stars" aria-hidden="true">★★★★★</span>
+      <span><strong>5,0</strong> bei Google, über 60 Fahrzeuge aufbereitet</span>
+    </a>
+  </div>
 </section>
 
-
-
-
-
-
-
-
-
-
-<section
-id="ueber-apo"
-class="about-section">
-
-<div class="about">
-
-<div class="about-left">
-
-<p class="section-tag">ÜBER MICH</p>
-
-<h2>
-
-Der Mensch dahinter
-
-</h2>
-
-<p>Ich bin Apo, 20 Jahre alt und Gründer von Autoreinigung Yilmaz. Ich arbeite an jedem Auto, bis das Ergebnis stimmt. Lieber ein Auto richtig als viele halbherzig.</p>
-
-<div class="about-features">
-
-<div>✓ Liebe zum Detail</div>
-
-<div>✓ Ehrlich &amp; transparent</div>
-
-<div>✓ Werte aus der Familie</div>
-
-<div>✓ Jedes Auto individuell</div>
-
-</div>
-
-</div>
-
-<div class="about-right">
-
-<img
-src="assets/images/apo.jpg"
-alt="Apo Yilmaz bei der Fahrzeugpflege"
-loading="lazy"
-decoding="async">
-
-</div>
-
-</div>
-
-</section>
-
-<section
-id="kontakt"
-class="contact">
-
-<div class="section-head">
-
-<p>
-
-KONTAKT
-
-</p>
-
-<h2>
-
-Termin anfragen
-
-</h2>
-
-<span>Wir melden uns meist innerhalb weniger Stunden.</span>
-
-</div>
-
-<div class="contact-wrapper">
-
-<div class="contact-left">
-
-<form id="contactForm" novalidate>
-
-<div class="input-group">
-<label for="cf-name">Name *</label>
-<input id="cf-name" type="text" name="name" placeholder="Dein Name" autocomplete="name" required>
-</div>
-
-<div class="input-row">
-
-<div class="input-group">
-<label for="cf-tel">Telefon</label>
-<input id="cf-tel" type="tel" name="telefon" placeholder="Telefon" autocomplete="tel">
-</div>
-
-<div class="input-group">
-<label for="cf-mail">E-Mail</label>
-<input id="cf-mail" type="email" name="email" placeholder="E-Mail" autocomplete="email">
-</div>
-
-</div>
-
-<div class="input-group">
-<label for="cf-car">Fahrzeug</label>
-<input id="cf-car" type="text" name="fahrzeug" placeholder="z. B. Audi A4 Avant">
-</div>
-
-<div class="input-group">
-<label for="cf-msg">Nachricht</label>
-<textarea id="cf-msg" rows="5" name="nachricht" placeholder="Wunschtermin, Paket, Zustand"></textarea>
-</div>
-
-<p class="form-hint">* Pflichtfeld. Bitte Telefon oder E-Mail angeben.</p>
-
-<div class="form-actions">
-<button type="submit" class="button-primary" data-send="whatsapp">Per WhatsApp senden</button>
-<button type="submit" class="button-secondary" data-send="email">Per E-Mail senden</button>
-</div>
-
-<p class="form-privacy">Deine Anfrage öffnet sich in WhatsApp oder deinem Mailprogramm. Die Website speichert keine Daten. Mehr in der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a>.</p>
-
-<p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
-
-</form>
-
-</div>
-
-<div class="contact-right">
-
-<div class="contact-card">
-
-<h3>Direkter Kontakt</h3>
-
-<p>Schreib oder ruf uns an.</p>
-
-<a
-href="https://wa.me/4915908445660?text=Hallo,%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Fahrzeugaufbereitung."
-target="_blank"
-rel="noopener"
-class="whatsapp-big">
-
-WhatsApp schreiben
-
-</a>
-
-<div class="contact-info">
-
-<a href="tel:+4915908445660"><span>Telefon</span>01590 8445660</a>
-
-<a href="mailto:autoreinigung.yilmaz@gmx.de"><span>E-Mail</span>autoreinigung.yilmaz@gmx.de</a>
-
-<div><span>Standort</span>Bad Bramstedt &amp; Umgebung</div>
-
-<div><span>Antwortzeit</span>meist innerhalb weniger Stunden</div>
-
-</div>
-
-</div>
-
-<div class="contact-card contact-benefits">
-
-<h3>Deine Vorteile</h3>
-
-<div class="contact-features">
-
-<div>✓ Kostenlose Beratung</div>
-
-<div>✓ Faire Richtpreise vorab</div>
-
-<div>✓ Abholservice auf Wunsch</div>
-
-<div>✓ Flexible Termine</div>
-
-</div>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-<footer>
-
-<div class="footer-top">
-
-<div class="footer-brand">
-
-<img src="assets/images/logo.png" alt="Autoreinigung Yilmaz Logo" width="160" height="160" loading="lazy">
-
-<p>Fahrzeugaufbereitung in Handarbeit. Bad Bramstedt und Umgebung.</p>
-
-</div>
-
-<div class="footer-links">
-
-<h3>
-
-Navigation
-
-</h3>
-
-<a href="#">
-
-Start</a>
-
-<a href="#experience">
-
-Leistungen</a>
-
-<a href="#preise">
-
-Preise</a>
-
-<a href="#galerie">
-
-Galerie</a>
-
-<a href="#ueber-apo">
-
-Über uns</a>
-
-<a href="#kontakt">
-
-Kontakt</a>
-
-</div>
-
-<div class="footer-services">
-
-<h3>Leistungen</h3>
-
-<a href="aussenaufbereitung.html">Außenaufbereitung</a>
-<a href="innenaufbereitung.html">Innenaufbereitung</a>
-<a href="motorraum.html">Motorraum</a>
-<a href="index.html#preise">Showroom Detailing Paket</a>
-
-</div>
-
-<div class="footer-contact">
-
-<h3>Kontakt</h3>
-
-<a href="tel:+4915908445660">01590 8445660</a>
-<a href="mailto:autoreinigung.yilmaz@gmx.de">autoreinigung.yilmaz@gmx.de</a>
-<a href="https://www.instagram.com/autoreinigung.yilmaz/" target="_blank" rel="noopener">Instagram: @autoreinigung.yilmaz</a>
-<p>Bad Bramstedt</p>
-
-</div>
-
-</div>
-
-<div class="footer-bottom">
-
-<p>
-
-© 2026 Autoreinigung Yilmaz · Inhaber Abdullah Yilmaz · Bad Bramstedt
-
-</p>
-
-<div class="footer-legal">
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-<a href="#" data-cookie-settings>Cookie-Einstellungen</a>
-</div>
-
-</div>
-
+<main id="inhalt">
+
+  <section class="block" id="leistungen" aria-labelledby="h-leistungen">
+    <div class="wrap">
+      <h2 id="h-leistungen">Leistungen</h2>
+      <div class="services">
+        <a class="service" href="aussenaufbereitung.html">
+          <img src="assets/images/aussen.jpg" alt="" loading="lazy">
+          <span class="service-name">Außen</span>
+          <span class="service-desc">Handwäsche, Felgen, Versiegelung</span>
+        </a>
+        <a class="service" href="innenaufbereitung.html">
+          <img src="assets/images/innen.jpg" alt="" loading="lazy">
+          <span class="service-name">Innen</span>
+          <span class="service-desc">Sitze, Teppiche, Geruch</span>
+        </a>
+        <a class="service" href="motorraum.html">
+          <img src="assets/images/motor.jpg" alt="" loading="lazy">
+          <span class="service-name">Motorraum</span>
+          <span class="service-desc">Schonend gereinigt und gepflegt</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-panel" id="preise" aria-labelledby="h-preise">
+    <span id="konfigurator" class="anchor"></span>
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="h-preise">Preise</h2>
+        <p>Größe wählen, Paket antippen, Preis sehen.</p>
+      </div>
+
+      <div class="pricer">
+        <div class="pricer-main">
+          <div class="seg" role="radiogroup" aria-label="Fahrzeuggröße">
+            <button type="button" class="seg-btn is-active" role="radio" aria-checked="true" data-size="0" data-label="Kleinwagen">Klein<small>Polo, Corsa</small></button>
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-size="20" data-label="Mittelklasse">Mittel<small>Golf, Kombi, SUV</small></button>
+            <button type="button" class="seg-btn" role="radio" aria-checked="false" data-size="40" data-label="Groß">Groß<small>Van, Transporter</small></button>
+          </div>
+
+          <div class="packages" role="radiogroup" aria-label="Paket">
+            <button type="button" class="pkg is-active" role="radio" aria-checked="true" data-base="69" data-name="Innen oder Außen">
+              <span class="pkg-top"><span class="pkg-name">Innen oder Außen</span><span class="pkg-price">ab <b>69</b> €</span></span>
+              <span class="pkg-desc">Tiefenreinigung innen oder Handwäsche außen.</span>
+            </button>
+            <button type="button" class="pkg" role="radio" aria-checked="false" data-base="129" data-name="Innen &amp; Außen">
+              <span class="pkg-top"><span class="pkg-name">Innen &amp; Außen <em>Empfehlung</em></span><span class="pkg-price">ab <b>129</b> €</span></span>
+              <span class="pkg-desc">Komplett innen und außen, inklusive Versiegelung.</span>
+            </button>
+            <button type="button" class="pkg" role="radio" aria-checked="false" data-base="299" data-name="Showroom Detailing" data-includes="ozon">
+              <span class="pkg-top"><span class="pkg-name">Showroom Detailing</span><span class="pkg-price">ab <b>299</b> €</span></span>
+              <span class="pkg-desc">Innen und außen plus Motorraum und Ozonbehandlung.</span>
+            </button>
+          </div>
+
+          <fieldset class="extras">
+            <legend>Extras</legend>
+            <label class="chip"><input type="checkbox" value="20" data-name="Sitzreinigung"><span>Sitze +20 €</span></label>
+            <label class="chip"><input type="checkbox" value="30" data-name="Tierhaare"><span>Tierhaare +30 €</span></label>
+            <label class="chip" data-extra="ozon"><input type="checkbox" value="40" data-name="Ozon"><span>Ozon +40 €</span></label>
+            <label class="chip"><input type="checkbox" value="20" data-name="Abholung"><span>Abholung +20 €</span></label>
+          </fieldset>
+        </div>
+
+        <aside class="total" aria-live="polite">
+          <div class="total-row">
+            <span>Richtpreis ab</span>
+            <strong><span id="totalPrice">69</span> €</strong>
+          </div>
+          <p class="total-sum" id="totalSummary">Kleinwagen, Innen oder Außen</p>
+          <a class="btn btn-block" href="#kontakt" id="totalCta">Mit dieser Auswahl anfragen</a>
+          <p class="fine">Unverbindlicher Richtpreis. Alle Preise sind Endpreise, gemäß § 19 UStG ohne Umsatzsteuer. Den festen Preis bekommst du vor Auftragsbeginn.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="bewertungen" aria-labelledby="h-bewertungen">
+    <div class="wrap">
+      <div class="block-head">
+        <h2 id="h-bewertungen">Bewertungen</h2>
+        <a class="rating" href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener"><b>5,0</b> <span class="stars" aria-hidden="true">★★★★★</span> auf Google</a>
+      </div>
+      <div class="reviews">
+      <figure class="review">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>„Ich habe dort sowohl meinen Porsche 911 Turbo S als auch meinen VW Polo reinigen lassen und bin mit dem Ergebnis bei beiden Fahrzeugen mehr als zufrieden. […] Man merkt sofort, dass hier mit viel Liebe zum Detail, Sorgfalt und Leidenschaft gearbeitet wird.“</blockquote>
+        <figcaption>Sidar E. <span>Google-Rezension</span></figcaption>
+      </figure>
+      <figure class="review">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>„Mein Golf 7 wurde bei Autoreinigung Yilmaz super aufbereitet und sieht wieder aus wie neu. Die Arbeit wurde sehr gründlich und professionell erledigt. […] Ich komme definitiv wieder.“</blockquote>
+        <figcaption>Malek N. <span>Google-Rezension</span></figcaption>
+      </figure>
+      <figure class="review">
+        <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+        <blockquote>„Ich bin absolut begeistert vom Endergebnis. Mein Auto sieht wieder aus wie neu, selbst die hartnäckigsten Flecken wurden entfernt. […] Eine klare Weiterempfehlung meinerseits.“</blockquote>
+        <figcaption>Sara S. <span>Google-Rezension</span></figcaption>
+      </figure>
+      </div>
+      <p class="fine">Gekürzte Auszüge aus Google. Die Bewertungen werden weder von uns noch von Google auf echte Kunden geprüft. Alle Rezensionen findest du auf <a href="https://www.google.com/maps/place/?q=place_id:ChIJtWhkqj51QqMRMWF3Jz12PyI" target="_blank" rel="noopener">Google</a>.</p>
+    </div>
+  </section>
+
+  <section class="block block-panel" id="galerie" aria-labelledby="h-galerie">
+    <div class="wrap compare-wrap">
+      <div class="block-head">
+        <h2 id="h-galerie">Vorher und nachher</h2>
+        <p>Regler ziehen und den Unterschied sehen.</p>
+      </div>
+      <div class="compare" id="compare" style="--pos:50%">
+        <img src="assets/images/after1.jpg" alt="Autositz nach der Innenaufbereitung" loading="lazy">
+        <div class="compare-before"><img src="assets/images/before1.jpg" alt="Autositz vor der Innenaufbereitung" loading="lazy"></div>
+        <span class="compare-tag compare-tag-l">Vorher</span>
+        <span class="compare-tag compare-tag-r">Nachher</span>
+        <span class="compare-handle" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="Vorher und nachher vergleichen">
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="ueber-apo" aria-labelledby="h-about">
+    <div class="wrap about">
+      <img class="about-photo" src="assets/images/apo.jpg" alt="Apo Yilmaz bei der Fahrzeugpflege" loading="lazy">
+      <div>
+        <h2 id="h-about">Hi, ich bin Apo.</h2>
+        <p>20 Jahre alt und Gründer von Autoreinigung Yilmaz. Ich arbeite an jedem Auto, bis das Ergebnis stimmt. Lieber ein Auto richtig als viele halbherzig.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block block-panel" id="kontakt" aria-labelledby="h-kontakt">
+    <div class="wrap contact">
+      <div class="contact-intro">
+        <h2 id="h-kontakt">Termin anfragen</h2>
+        <p>Wir melden uns meist innerhalb weniger Stunden.</p>
+        <ul class="direct">
+          <li><a href="tel:+4915908445660">01590 8445660</a></li>
+          <li><a href="mailto:autoreinigung.yilmaz@gmx.de">autoreinigung.yilmaz@gmx.de</a></li>
+          <li>Bad Bramstedt und Umgebung</li>
+        </ul>
+      </div>
+
+      <form id="contactForm" class="form" novalidate>
+        <label class="field">
+          <span>Name</span>
+          <input type="text" name="name" autocomplete="name" required>
+        </label>
+        <div class="field-row">
+          <label class="field">
+            <span>Telefon</span>
+            <input type="tel" name="telefon" autocomplete="tel">
+          </label>
+          <label class="field">
+            <span>E-Mail</span>
+            <input type="email" name="email" autocomplete="email">
+          </label>
+        </div>
+        <label class="field">
+          <span>Fahrzeug und Wunschtermin</span>
+          <textarea name="nachricht" rows="3" placeholder="z. B. Golf 7, nächste Woche"></textarea>
+        </label>
+        <p class="form-choice" id="formChoice">Auswahl: Kleinwagen, Innen oder Außen, ab 69 €</p>
+        <div class="form-actions">
+          <button type="submit" class="btn btn-wa" data-send="whatsapp">Per WhatsApp senden</button>
+          <button type="submit" class="btn btn-ghost" data-send="email">Per E-Mail senden</button>
+        </div>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        <p class="fine">Name und Telefon oder E-Mail genügen. Die Anfrage öffnet sich in WhatsApp oder deinem Mailprogramm, die Website speichert nichts. Mehr in der <a href="datenschutz.html#kontaktformular">Datenschutzerklärung</a>.</p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-mark">Autoreinigung Yilmaz</p>
+      <p>Inhaber Abdullah Yilmaz, Bad Bramstedt</p>
+    </div>
+    <nav class="footer-links" aria-label="Weitere Seiten">
+      <a href="aussenaufbereitung.html">Außenaufbereitung</a>
+      <a href="innenaufbereitung.html">Innenaufbereitung</a>
+      <a href="motorraum.html">Motorraum</a>
+      <a href="https://www.instagram.com/autoreinigung.yilmaz/" target="_blank" rel="noopener">Instagram</a>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+      <a href="#" data-cookie-settings>Cookie-Einstellungen</a>
+    </nav>
+  </div>
 </footer>
-<button id="backToTop" class="back-to-top" type="button" aria-label="Nach oben scrollen">↑</button>
 
-<script src="assets/js/consent.js" defer></script>
-<script src="script.js" defer></script>
-
+<div class="dock" id="dock" aria-label="Schnellkontakt">
+  <a class="btn btn-wa" href="https://wa.me/4915908445660?text=Hallo%2C%20ich%20m%C3%B6chte%20einen%20Termin%20f%C3%BCr%20eine%20Fahrzeugaufbereitung%20anfragen." target="_blank" rel="noopener">WhatsApp</a>
+  <a class="btn btn-ghost" href="tel:+4915908445660">Anrufen</a>
 </div>
 
 </body>
-
 </html>
